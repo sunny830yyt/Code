@@ -1,0 +1,55 @@
+# 实验报告：Windows 环境下用 Java 实现 Web 服务器
+
+## 一、实验目的
+实现一个简单的 Web 服务器，理解 Web 服务器的基本工作原理。
+
+## 二、实验环境
+- 操作系统：Windows
+- 编程语言：Java
+
+## 三、关键代码及注释
+```java:c:\Users\yytbi\Desktop\Code\java\demo\src\WebServer.java
+import java.io.IOException;
+import java.io.OutputStream;
+import java.net.InetSocketAddress;
+
+import com.sun.net.httpserver.HttpExchange;
+import com.sun.net.httpserver.HttpHandler;
+import com.sun.net.httpserver.HttpServer;
+
+public class WebServer {
+    public static void main(String[] args) throws Exception {
+        // 创建一个监听端口 8000 的 HTTP 服务器
+        HttpServer server = HttpServer.create(new InetSocketAddress(8000), 0);
+        // 为根路径注册处理器
+        server.createContext("/", new MyHandler());
+        // 使用默认执行器
+        server.setExecutor(null); 
+        // 启动服务器
+        server.start();
+        System.out.println("Server started on port 8000");
+    }
+
+    static class MyHandler implements HttpHandler {
+        @Override
+        public void handle(HttpExchange t) throws IOException {
+            // 定义响应内容
+            String response = "<h1>Hello, World!</h1>";
+            // 发送响应头，状态码 200
+            t.sendResponseHeaders(200, response.length());
+            // 获取响应输出流
+            OutputStream os = t.getResponseBody();
+            // 写入响应内容
+            os.write(response.getBytes());
+            // 关闭输出流
+            os.close();
+        }
+    }
+}
+```
+
+## 四、运行结果
+此处需插入运行结果截图。
+
+## 五、实验总结
+简要描述实验过程和收获。

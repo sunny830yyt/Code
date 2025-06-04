@@ -1,0 +1,91 @@
+server:
+  port: 8080
+
+spring:
+  # 数据库配置
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/forum?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+    # 使用Druid数据源
+    type: com.alibaba.druid.pool.DruidDataSource
+    druid:
+      # 初始化大小，最小，最大
+      initial-size: 5
+      min-idle: 5
+      max-active: 20
+      # 配置获取连接等待超时的时间
+      max-wait: 60000
+
+  # Redis配置
+  redis:
+    host: localhost
+    port: 6379
+    database: 0
+    timeout: 10000
+    lettuce:
+      pool:
+        max-active: 8
+        max-wait: -1
+        max-idle: 8
+        min-idle: 0
+
+# JWT配置
+jwt:
+  # JWT加解密使用的密钥
+  secret: zhihuclone123456
+  # JWT的过期时间（24小时）
+  expiration: 86400000
+
+# MyBatis-Plus配置
+mybatis-plus:
+  # XML文件位置
+  mapper-locations: classpath*:/mapper/**/*.xml
+  # 实体类位置
+  type-aliases-package: com.example.zhihuclone.entity
+  configuration:
+    # 驼峰命名转换
+    map-underscore-to-camel-case: true
+    # 开启SQL日志打印
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    # 开启二级缓存
+    cache-enabled: true
+  global-config:
+    db-config:
+      # 主键类型：自增
+      id-type: auto
+      # 逻辑删除配置
+      logic-delete-field: isDeleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+    banner: false
+
+# 日志配置
+logging:
+  level:
+    root: info
+    com.example.zhihuclone: debug
+    com.example.zhihuclone.mapper: debug
+
+# 跨域配置
+cors:
+  allowed-origins: "*"
+  allowed-methods: "*"
+  allowed-headers: "*"
+  exposed-headers: "Authorization"
+  allow-credentials: false
+  max-age: 3600
+
+# 文件上传配置
+spring.servlet.multipart:
+  max-file-size: 10MB
+  max-request-size: 10MB
+
+# 腾讯云COS配置
+cos:
+  secret-id: 
+  secret-key: 
+  region: 
+  bucket-name: 
+  url-prefix: 

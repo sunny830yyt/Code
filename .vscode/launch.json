@@ -1,0 +1,75 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "type": "java",
+        "name": "JavaWebServer",
+        "request": "launch",
+        "mainClass": "JavaWebServer",
+        "projectName": ""
+      },
+      {
+        "type": "java",
+        "name": "WebServer",
+        "request": "launch",
+        "mainClass": "WebServer",
+        "projectName": ""
+      },
+      {
+        "type": "java",
+        "name": "Main",
+        "request": "launch",
+        "mainClass": "com.example.Main",
+        "projectName": ""
+      },
+      {
+        "type": "java",
+        "name": "Main",
+        "request": "launch",
+        "mainClass": "simple_website.Main",
+        "projectName": ""
+      },
+      {
+        "type": "java",
+        "name": "DatabaseExample",
+        "request": "launch",
+        "mainClass": "DatabaseExample",
+        "projectName": ""
+      },
+      {
+        "type": "java",
+        "name": "DatabaseExample",
+        "request": "launch",
+        "mainClass": "simple_web.DatabaseExample",
+        "projectName": ""
+      },
+      {
+        "type": "java",
+        "name": "Main",
+        "request": "launch",
+        "mainClass": "simple_web.Main",
+        "projectName": ""
+      },
+      {
+        "name": "(gdb) Launch",
+        "type": "cppdbg",
+        "request": "launch",
+        "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+        "args": [],
+        "stopAtEntry": false,
+        "cwd": "${workspaceRoot}",
+        "environment": [],
+        "externalConsole": true,
+        "MIMode": "gdb",
+        "miDebuggerPath": "D:\\programfile\\MinGW\\MinGW\\bin",
+        "preLaunchTask": "g++",
+        "setupCommands": [
+          {
+            "description": "Enable pretty-printing for gdb",
+            "text": "-enable-pretty-printing",
+            "ignoreFailures": true
+          }
+        ]
+      }
+    ]
+  }

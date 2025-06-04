@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- 圆形背景 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0"/>
+    
+    <!-- 知字变形设计 -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M38,38L70,38L70,46L46,46L46,54L66,54L66,62L46,62L46,70L70,70L70,78L38,78L38,38Z"/>
+    
+    <!-- 装饰性圆点 -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M54,84m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"/>
+</vector> 

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotChatHistory">
+    <option name="conversations">
+      <list>
+        <Conversation>
+          <option name="createTime" value="1748160681564" />
+          <option name="id" value="0197067f165c7768931f9dd6a5e557a5" />
+          <option name="title" value="新对话 2025年5月25日 16:11:21" />
+          <option name="updateTime" value="1748160681564" />
+        </Conversation>
+        <Conversation>
+          <option name="createTime" value="1748159612878" />
+          <option name="id" value="0197066ec7ce719f9740f4bb3119d7fc" />
+          <option name="title" value="新对话 2025年5月25日 15:53:32" />
+          <option name="updateTime" value="1748159612878" />
+        </Conversation>
+        <Conversation>
+          <option name="createTime" value="1746535980472" />
+          <option name="id" value="0196a5a81db871109f742a768468bd9d" />
+          <option name="title" value="新对话 2025年5月06日 20:53:00" />
+          <option name="updateTime" value="1746535980472" />
+        </Conversation>
+        <Conversation>
+          <option name="createTime" value="1746530460376" />
+          <option name="id" value="0196a553e2d879f1a059417614c175c3" />
+          <option name="title" value="新对话 2025年5月06日 19:21:00" />
+          <option name="updateTime" value="1746530460376" />
+        </Conversation>
+      </list>
+    </option>
+  </component>
+</project>

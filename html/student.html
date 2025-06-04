@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>学生管理系统</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <h2>学生列表</h2>
+        <table class="table" id="studentTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>姓名</th>
+                    <th>年龄</th>
+                    <th>性别</th>
+                    <th>专业</th>
+                    <th>操作</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- 数据将通过JavaScript动态加载 -->
+            </tbody>
+        </table>
+        
+        <button class="btn btn-primary" onclick="showAddForm()">添加学生</button>
+        
+        <!-- 添加/编辑表单 -->
+        <div id="studentForm" style="display:none; margin-top:20px;">
+            <h3 id="formTitle">添加学生</h3>
+            <form id="form">
+                <input type="hidden" id="studentId">
+                <div class="mb-3">
+                    <label class="form-label">姓名</label>
+                    <input type="text" class="form-control" id="name" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">年龄</label>
+                    <input type="number" class="form-control" id="age">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">性别</label>
+                    <select class="form-select" id="gender">
+                        <option value="男">男</option>
+                        <option value="女">女</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">专业</label>
+                    <input type="text" class="form-control" id="major">
+                </div>
+                <button type="button" class="btn btn-primary" onclick="submitForm()">提交</button>
+                <button type="button" class="btn btn-secondary" onclick="hideForm()">取消</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

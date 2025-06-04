@@ -1,0 +1,2 @@
+rootProject.name = "ZhihuCloneApp"
+include ':app' 

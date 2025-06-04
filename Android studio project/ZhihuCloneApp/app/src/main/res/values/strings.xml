@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">问问</string>
+    
+    <!-- 登录和注册 -->
+    <string name="login">登录</string>
+    <string name="register">注册</string>
+    <string name="username">用户名</string>
+    <string name="password">密码</string>
+    <string name="confirm_password">确认密码</string>
+    <string name="email">邮箱</string>
+    <string name="no_account">还没有账号？</string>
+    <string name="has_account">已有账号？</string>
+    
+    <!-- 主界面 -->
+    <string name="home">首页</string>
+    <string name="my_questions">我的提问</string>
+    <string name="my_answers">我的回答</string>
+    <string name="profile">个人中心</string>
+    <string name="create_question">提问</string>
+    
+    <!-- 问题详情 -->
+    <string name="question_detail">问题详情</string>
+    <string name="create_answer">写回答</string>
+    <string name="submit">提交</string>
+    <string name="question_title">问题标题</string>
+    <string name="question_content">问题描述</string>
+    <string name="answer_content">回答内容</string>
+    <string name="search">搜索</string>
+    <string name="search_hint">搜索问题</string>
+    
+    <!-- 其他 -->
+    <string name="loading">加载中…</string>
+    <string name="network_error">网络错误，请重试</string>
+    <string name="unknown_error">未知错误，请重试</string>
+</resources> 

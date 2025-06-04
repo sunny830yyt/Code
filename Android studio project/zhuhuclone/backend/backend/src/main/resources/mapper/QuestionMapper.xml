@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.zhihuclone.mapper.QuestionMapper">
+
+    <!-- 基础字段映射 -->
+    <resultMap id="BaseResultMap" type="com.example.zhihuclone.entity.Question">
+        <id column="id" property="id"/>
+        <result column="title" property="title"/>
+        <result column="description" property="description"/>
+        <result column="user_id" property="userId"/>
+        <result column="nickname" property="nickname"/>
+        <result column="photo" property="photo"/>
+        <result column="create_time" property="createTime"/>
+        <result column="view_count" property="viewCount"/>
+        <result column="answer_count" property="answerCount"/>
+        <result column="follow_count" property="followCount"/>
+    </resultMap>
+
+    <!-- 问题VO映射 -->
+    <resultMap id="QuestionVOMap" type="com.example.zhihuclone.vo.question.QuestionVO">
+        <id column="id" property="id"/>
+        <result column="title" property="title"/>
+        <result column="description" property="description"/>
+        <result column="user_id" property="userId"/>
+        <result column="nickname" property="nickname"/>
+        <result column="photo" property="photo"/>
+        <result column="create_time" property="createTime"/>
+        <result column="view_count" property="viewCount"/>
+        <result column="answer_count" property="answerCount"/>
+        <result column="follow_count" property="followCount"/>
+    </resultMap>
+
+    <!-- 分页查询用户的问题列表 -->
+    <select id="selectPageByUserId" resultMap="QuestionVOMap">
+        SELECT
+            id, title, description, user_id, nickname, photo,
+            create_time, view_count, answer_count, follow_count
+        FROM question
+        WHERE user_id = #{userId}
+        ORDER BY create_time DESC
+    </select>
+
+    <!-- 分页查询最新问题列表 -->
+    <select id="selectLatestQuestions" resultMap="QuestionVOMap">
+        SELECT
+            id, title, description, user_id, nickname, photo,
+            create_time, view_count, answer_count, follow_count
+        FROM question
+        ORDER BY create_time DESC
+    </select>
+
+    <!-- 根据关键字分页搜索问题 -->
+    <select id="selectPageByKeyword" resultMap="QuestionVOMap">
+        SELECT
+            id, title, description, user_id, nickname, photo,
+            create_time, view_count, answer_count, follow_count
+        FROM question
+        WHERE title LIKE CONCAT('%', #{keyword}, '%')
+        ORDER BY create_time DESC
+    </select>
+
+    <!-- 查询问题详情 -->
+    <select id="selectDetailById" resultMap="QuestionVOMap">
+        SELECT
+            id, title, description, user_id, nickname, photo,
+            create_time, view_count, answer_count, follow_count
+        FROM question
+        WHERE id = #{id}
+    </select>
+    
+    <!-- 根据ID查询问题基本信息 -->
+    <select id="selectQuestionById" resultMap="QuestionVOMap">
+        SELECT
+            id, title, description, user_id, nickname, photo,
+            create_time, view_count, answer_count, follow_count
+        FROM question
+        WHERE id = #{id}
+    </select>
+</mapper>
